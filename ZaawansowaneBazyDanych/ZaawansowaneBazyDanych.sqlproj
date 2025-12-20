@@ -70,17 +70,18 @@
     <Folder Include="dbo\User Defined Types\" />
     <Folder Include="Security\" />
     <Folder Include="SalesLT\Sequences\" />
+    <Folder Include="234643\" />
+    <Folder Include="234643\Tables\" />
+    <Folder Include="dbo\XMLSchemaCollections\" />
   </ItemGroup>
   <ItemGroup>
     <Build Include="dbo\Tables\BuildVersion.sql" />
     <Build Include="dbo\Tables\ErrorLog.sql" />
     <Build Include="SalesLT\Tables\Address.sql" />
-    <Build Include="SalesLT\Tables\CustomerAddress.sql" />
     <Build Include="SalesLT\Tables\SalesOrderDetail.sql" />
     <Build Include="SalesLT\Tables\SalesOrderHeader.sql" />
     <Build Include="dbo\Tables\ProductsCategories234643.sql" />
     <Build Include="Student_643\Tables\ProduktyS.sql" />
-    <Build Include="SalesLT\Tables\Customer.sql" />
     <Build Include="SalesLT\Tables\ProductModel.sql" />
     <Build Include="SalesLT\Tables\ProductDescription.sql" />
     <Build Include="SalesLT\Tables\Product.sql" />
@@ -103,5 +104,11 @@
     <Build Include="Security\SalesLT.sql" />
     <Build Include="Security\Student_643.sql" />
     <Build Include="SalesLT\Sequences\SalesOrderNumber.sql" />
+    <Build Include="SalesLT\Tables\ProductAttribute.sql" />
+    <Build Include="234643\Tables\CustomerHistory.sql" />
+    <Build Include="234643\Tables\Customer.sql" />
+    <Build Include="234643\Tables\CustomerAddress.sql" />
+    <Build Include="Security\234643.sql" />
+    <Build Include="dbo\XMLSchemaCollections\ProductSchema.sql" />
   </ItemGroup>
 </Project>
