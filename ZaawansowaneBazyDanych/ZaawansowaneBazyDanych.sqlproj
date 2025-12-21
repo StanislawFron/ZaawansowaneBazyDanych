@@ -73,6 +73,9 @@
     <Folder Include="234643\" />
     <Folder Include="234643\Tables\" />
     <Folder Include="dbo\XMLSchemaCollections\" />
+    <Folder Include="Student_3\" />
+    <Folder Include="Student_3\Views\" />
+    <Folder Include="Student_3\Functions\" />
   </ItemGroup>
   <ItemGroup>
     <Build Include="dbo\Tables\BuildVersion.sql" />
@@ -110,5 +113,10 @@
     <Build Include="234643\Tables\CustomerAddress.sql" />
     <Build Include="Security\234643.sql" />
     <Build Include="dbo\XMLSchemaCollections\ProductSchema.sql" />
+    <Build Include="Student_3\Views\TheBestCustomers.sql" />
+    <Build Include="Student_3\Functions\ufn_IsPriceHigherThanCurrent.sql" />
+    <Build Include="Student_3\Functions\ufn_ProductsJsonByCategory.sql" />
+    <Build Include="Student_3\Functions\AreOrderPricesHigherThanValue.sql" />
+    <Build Include="Security\Student_3.sql" />
   </ItemGroup>
 </Project>
