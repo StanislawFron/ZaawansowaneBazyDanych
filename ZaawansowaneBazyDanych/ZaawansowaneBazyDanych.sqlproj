@@ -76,6 +76,8 @@
     <Folder Include="Student_3\" />
     <Folder Include="Student_3\Views\" />
     <Folder Include="Student_3\Functions\" />
+    <Folder Include="s3_surname\" />
+    <Folder Include="s3_surname\User Defined Types\" />
   </ItemGroup>
   <ItemGroup>
     <Build Include="dbo\Tables\BuildVersion.sql" />
@@ -118,5 +120,7 @@
     <Build Include="Student_3\Functions\ufn_ProductsJsonByCategory.sql" />
     <Build Include="Student_3\Functions\AreOrderPricesHigherThanValue.sql" />
     <Build Include="Security\Student_3.sql" />
+    <Build Include="s3_surname\User Defined Types\LastName.sql" />
+    <Build Include="Security\s3_surname.sql" />
   </ItemGroup>
 </Project>
