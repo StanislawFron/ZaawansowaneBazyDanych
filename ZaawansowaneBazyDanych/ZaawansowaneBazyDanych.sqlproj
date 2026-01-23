@@ -80,6 +80,7 @@
     <Folder Include="s3_surname\User Defined Types\" />
     <Folder Include="234643\Functions\" />
     <Folder Include="234643\Stored Procedures\" />
+    <Folder Include="Database Triggers\" />
   </ItemGroup>
   <ItemGroup>
     <Build Include="dbo\Tables\BuildVersion.sql" />
@@ -127,5 +128,15 @@
     <Build Include="234643\Functions\customerAlreadyExists.sql" />
     <Build Include="234643\Stored Procedures\insertCustomer.sql" />
     <Build Include="234643\Stored Procedures\getFilteredCustomers.sql" />
+    <Build Include="SalesLT\Tables\ProductUpdateListPriceMoreThan20PercentLog.sql" />
+    <Build Include="SalesLT\Tables\ProductSuppliers.sql" />
+    <Build Include="SalesLT\Tables\ProductPriceHistory.sql" />
+    <Build Include="SalesLT\Tables\DeletedCustomersLog.sql" />
+    <Build Include="SalesLT\Tables\CustomerAddress.sql" />
+    <Build Include="SalesLT\Tables\Customer.sql" />
+    <Build Include="dbo\Tables\Year_Sales.sql" />
+    <Build Include="dbo\Tables\Grades.sql" />
+    <Build Include="dbo\Tables\DatabaseAuditLog.sql" />
+    <Build Include="Database Triggers\trg_AlterDropCreate.sql" />
   </ItemGroup>
 </Project>
